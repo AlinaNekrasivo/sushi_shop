@@ -1,0 +1,366 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f1f1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar {
+    background-color: #15181b;
+    color: white;
+    padding: 1rem 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: rgb(182, 93, 93);
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.nav-menu a:hover {
+    color: rgb(182, 93, 93);
+}
+
+.page-title {
+    text-align: center;
+    margin: 2rem 0;
+    color: rgb(182, 93, 93);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid black;
+    transition: all 0.5s;
+}
+
+.product-card:hover {
+    scale: 1.02;
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.no-image {
+    width: 100%;
+    height: 200px;
+    background-color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+}
+
+.product-title {
+    padding: 1rem 1rem 0.5rem;
+    font-size: 1.2rem;
+    color: #15181b;
+}
+
+.product-description {
+    padding: 0 1rem;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+.product-price {
+    padding: 1rem;
+    font-weight: bold;
+    color: rgb(182, 93, 93);
+    font-size: 1.2rem;
+}
+
+.sort-panel {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: white;
+    border-radius: 4px;
+}
+
+.sort-link {
+    display: inline-block;
+    margin-left: 1rem;
+    color: rgb(182, 93, 93);
+    text-decoration: none;
+}
+
+.sort-link:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: rgb(182, 93, 93);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: rgb(162, 61, 61);
+}
+
+.catalog-link {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+footer {
+    background-color: #15181b;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+.about-text{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 30px;
+    background-color: #fff;
+    margin-bottom: 15px;
+}
+
+.hr-about{
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.h2-about{
+    color: rgb(182, 93, 93);
+}
+
+/* Стили для ссылок-карточек */
+.product-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* Детальная страница товара */
+.product-detail {
+    padding: 2rem 0;
+}
+
+.product-detail-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.product-detail-image {
+    height: 400px;
+    overflow: hidden;
+}
+
+.product-detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.no-image-large {
+    height: 400px;
+    background-color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-size: 1.2rem;
+}
+
+.product-detail-info {
+    padding: 2rem;
+}
+
+.product-detail-title {
+    font-size: 2rem;
+    color: rgb(182, 93, 93);
+    margin-bottom: 1.5rem;
+}
+
+.product-detail-description,
+.product-detail-price {
+    margin-bottom: 2rem;
+}
+
+.product-detail-description h2,
+.product-detail-price h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.product-detail-description p {
+    font-size: 1.1rem;
+}
+
+.product-detail-price p {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: rgb(182, 93, 93);
+}
+
+.product-detail-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.product-detail-actions .btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .product-detail-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-detail-image {
+        height: 300px;
+    }
+}
+
+/* НОВОСТИ */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.news-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid black;
+    transition: all 0.6s;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card:hover {
+    scale: 1.01;
+}
+
+.news-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.news-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.news-no-image {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: white;
+}
+
+.news-content {
+    padding: 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-title {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.news-date {
+    color: rgb(182, 93, 93);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.date-icon {
+    font-size: 1.1rem;
+}
+
+.news-text {
+    color: #4e4e4e;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    flex: 1;
+}
+
+.no-news {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem;
+    background: white;
+    border-radius: 12px;
+    color: #7f8c8d;
+    font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .news-image {
+        height: 180px;
+    }
+}

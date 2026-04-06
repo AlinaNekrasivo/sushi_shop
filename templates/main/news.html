@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<h1 class="page-title">Акции</h1>
+
+<div class="news-grid">
+    {% for news in news_list %}
+    <div class="news-card">
+        <div class="news-image">
+            {% if news.image %}
+            <img src="{{ news.image.url }}" alt="{{ news.title }}">
+            {% else %}
+            <div class="news-no-image">
+                <span>📰</span>
+            </div>
+            {% endif %}
+        </div>
+        <div class="news-content">
+            <h2 class="news-title">{{ news.title }}</h2>
+            <div class="news-date">
+                {{ news.date|date:"d E Y" }}
+            </div>
+            <p class="news-text">{{ news.text }}</p>
+        </div>
+    </div>
+    {% empty %}
+    <div class="no-news">
+        <p>Новостей пока нет</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
